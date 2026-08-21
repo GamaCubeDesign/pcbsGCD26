@@ -1,0 +1,20 @@
+# VS Code Local History
+.history/
+
+# Backups e autosave do KiCad
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+_autosave-*
+*~
+
+# Estado local por máquina
+*.kicad_prl
+fp-info-cache
+
+# Gerados
+/gerbers/
+/production/
+*.net
